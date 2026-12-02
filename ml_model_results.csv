@@ -1,0 +1,2 @@
+Model,Training_Records,Testing_Records,MAE,RMSE,R2_Score
+Random Forest Regression,6390,1598,825.372191600023,1121.5038820660652,0.5396072967726862
